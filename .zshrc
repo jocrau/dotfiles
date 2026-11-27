@@ -40,6 +40,10 @@ ZSH_DISABLE_COMPFIX="true"
 # Configure Powerlevel10k for faster startup
 POWERLEVEL9K_DISABLE_CONFIGURATION_WIZARD=true
 
+# Autosuggestion color: Solarized base01. The default fg=8 is the background
+# color in Solarized themes (Herdr's included), which hides the suggestion.
+ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE='fg=#586e75'
+
 # Essential plugins - keep these loaded on every startup
 plugins=(
     zsh-autosuggestions 
